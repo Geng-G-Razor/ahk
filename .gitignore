@@ -1,0 +1,19 @@
+# AutoHotkey compiled scripts
+*.exe
+
+# Backup files
+*.bak
+*~
+
+# Log files
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
