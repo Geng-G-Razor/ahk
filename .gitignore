@@ -1,21 +1,26 @@
-# macOS
-.DS_Store
+# AutoHotkey compiled output
+*.exe
 
-# JetBrains / WebStorm local workspace files
-.idea/
-*.iml
+# Backups and temporary files
+*.bak
+*.tmp
+*.temp
+*.orig
+*~
 
 # Logs
 *.log
 
-# Temporary files
-*.tmp
-*.temp
-*.bak
-*.orig
+# OS files
+.DS_Store
+Thumbs.db
 
-# AutoHotkey compiled output
-*.exe
+# IDE files
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
 
 # Windows shortcut artifacts sometimes created during testing/package flows
 *.lnk
