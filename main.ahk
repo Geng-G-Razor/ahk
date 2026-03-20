@@ -5,6 +5,8 @@ CoordMode("Mouse", "Screen")
 AVATAR_POS := [100, 200]
 EQUIPMENT_POS := [2000, 400]
 FAST_FORWARD_POS := [1500, 1500]
+SAVE_POS := [1280, 800]
+LOAD_POS := [1280, 900]
 CHARACTER_1_POS := [500, 1400]
 CHARACTER_X_STEP := 150
 
@@ -25,6 +27,16 @@ q:: {
 ; 点击快进按钮
 k:: {
     Click FAST_FORWARD_POS[1], FAST_FORWARD_POS[2]
+}
+
+; 点击存档
+o:: {
+    Click SAVE_POS[1], SAVE_POS[2]
+}
+
+; 点击读档
+p:: {
+    Click LOAD_POS[1], LOAD_POS[2]
 }
 
 ; 点击人物1-9
