@@ -31,11 +31,15 @@ k:: {
 
 ; 点击存档
 o:: {
+    Send "{Esc}"
+    Sleep 500
     Click SAVE_POS[1], SAVE_POS[2]
 }
 
 ; 点击读档
 p:: {
+    Send "{Esc}"
+    Sleep 500
     Click LOAD_POS[1], LOAD_POS[2]
 }
 
