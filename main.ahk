@@ -19,17 +19,17 @@ SCREEN_CENTER_POS := [1280, 800]
 
 ; 点击头像框
 `:: {
-    Click AVATAR_POS[1], AVATAR_POS[2]
+    ClickPos(AVATAR_POS)
 }
 
 ; 点击装备栏
 q:: {
-    Click EQUIPMENT_POS[1], EQUIPMENT_POS[2]
+    ClickPos(EQUIPMENT_POS)
 }
 
 ; 点击快进按钮
 k:: {
-    Click FAST_FORWARD_POS[1], FAST_FORWARD_POS[2]
+    ClickPos(FAST_FORWARD_POS)
     Sleep 100
     MouseMove SCREEN_CENTER_POS[1], SCREEN_CENTER_POS[2]
 }
@@ -38,14 +38,14 @@ k:: {
 o:: {
     Send "{Esc}"
     Sleep 500
-    Click SAVE_POS[1], SAVE_POS[2]
+    ClickPos(SAVE_POS)
 }
 
 ; 点击读档
 p:: {
     Send "{Esc}"
     Sleep 500
-    Click LOAD_POS[1], LOAD_POS[2]
+    ClickPos(LOAD_POS)
 }
 
 ; 点击人物1-9
@@ -80,14 +80,18 @@ F5:: {
 
 #HotIf
 
+ClickPos(pos) {
+    Click pos[1], pos[2]
+}
+
 ClickCharacter(index) {
     x := CHARACTER_1_POS[1] + (index - 1) * CHARACTER_X_STEP
     y := CHARACTER_1_POS[2]
-    Click x, y
+    ClickPos([x, y])
 }
 
 ClickSidebar(index) {
     x := SIDEBAR_1_POS[1]
     y := SIDEBAR_1_POS[2] + (index - 1) * SIDEBAR_Y_STEP
-    Click x, y
+    ClickPos([x, y])
 }
