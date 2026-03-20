@@ -1,32 +1,7 @@
 #Requires AutoHotkey v2.0
+#Include config.ahk
 
 CoordMode("Mouse", "Screen")
-
-; 头像框
-AVATAR_POS := [100, 200]
-
-; 装备栏
-EQUIPMENT_POS := [2000, 400]
-
-; 快进按钮
-FAST_FORWARD_POS := [1500, 1500]
-
-; 存档
-SAVE_POS := [1280, 800]
-
-; 读档
-LOAD_POS := [1280, 900]
-
-; 底部人物栏第1个角色
-CHARACTER_1_POS := [500, 1400]
-CHARACTER_X_STEP := 150
-
-; 左侧边栏第1个角色
-SIDEBAR_1_POS := [200, 400]
-SIDEBAR_Y_STEP := 100
-
-; 屏幕中心点(2560 x 1600)
-SCREEN_CENTER_POS := [1280, 800]
 
 #F12::Reload
 
